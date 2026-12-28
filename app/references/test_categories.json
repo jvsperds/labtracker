@@ -1,0 +1,130 @@
+[
+  {
+    "category": "Diabetes / Blood Sugar",
+    "match": [
+      "hba1c",
+      "hba1c (ngsp)",
+      "hba1c (ifcc)",
+      "estimated average glucose",
+      "glucose (fasting)",
+      "fasting glucose"
+    ]
+  },
+  {
+    "category": "Lipid Panel",
+    "match": [
+      "total cholesterol",
+      "cholesterol (total)",
+      "hdl cholesterol",
+      "hdl",
+      "ldl cholesterol",
+      "ldl",
+      "non-hdl cholesterol",
+      "triglycerides",
+      "vldl cholesterol",
+      "vldl",
+      "total cholesterol/hdl ratio",
+      "total cholesterol/hdl"
+    ]
+  },
+  {
+    "category": "Kidney Function",
+    "match": [
+      "creatinine",
+      "creatinine with egfr",
+      "egfr",
+      "uric acid",
+      "uric acid (bua)",
+      "urea/bun",
+      "urea / bun",
+      "bun",
+      "urea"
+    ]
+  },
+  {
+    "category": "Electrolytes",
+    "match": [
+      "sodium",
+      "potassium",
+      "chloride"
+    ]
+  },
+  {
+    "category": "Liver Function",
+    "match": [
+      "alt (sgpt)",
+      "alt",
+      "sgpt",
+      "ast (sgot)",
+      "ast",
+      "sgot"
+    ]
+  },
+  {
+    "category": "Minerals & Vitamins",
+    "match": [
+      "calcium"
+    ]
+  },
+  {
+    "category": "Complete Blood Count",
+    "match": [
+      "rbc count (blood)",
+      "red cell count",
+      "rbc count",
+      "hemoglobin",
+      "hct",
+      "hematocrit",
+      "mcv",
+      "mch",
+      "mchc",
+      "rdw-cv",
+      "rdw",
+      "wbc count (blood)",
+      "white cell count",
+      "wbc count",
+      "neutrophils",
+      "lymphocytes",
+      "monocytes",
+      "eosinophils",
+      "basophils",
+      "platelet count"
+    ]
+  },
+  {
+    "category": "Urinalysis",
+    "match": [
+      "urinalysis - color",
+      "urinalysis - appearance",
+      "urinalysis - specific gravity",
+      "urinalysis - ph",
+      "urinalysis - glucose",
+      "urinalysis - ketones",
+      "urinalysis - protein",
+      "urinalysis - nitrite",
+      "urinalysis - bilirubin",
+      "urinalysis - urobilinogen",
+      "urinalysis - blood",
+      "urinalysis - leucocytes",
+      "urinalysis - leukocytes",
+      "urinalysis - rbc count (urine)",
+      "urinalysis - wbc count (urine)",
+      "urinalysis - epithelial cells",
+      "urinalysis - bacteria",
+      "urinalysis - casts",
+      "urinalysis - others",
+      "rbc count (urine)",
+      "wbc count (urine)"
+    ]
+  },
+  {
+    "category": "Imaging & Cardiac",
+    "match": [
+      "chest x-ray (pa/ap)",
+      "chest x-ray",
+      "xray - chest",
+      "ecg",
+      "ekg"
+    ]
+  }
+]

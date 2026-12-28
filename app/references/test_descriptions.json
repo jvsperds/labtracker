@@ -1,0 +1,269 @@
+{
+  "_readme": "Educational, general-purpose descriptions of common lab/diagnostic tests, used by generate_report.py to add an 'About this test' section under each test's history table. Keyed by a canonical name; 'match' lists the test-name strings/patterns this entry should apply to (case-insensitive, matched after stripping trailing parenthetical qualifiers like '(Blood)' or '(NGSP)'). This is general medical education content, not a diagnosis of any specific patient's results -- keep entries factual and non-alarming.",
+
+  "hba1c": {
+    "match": ["hba1c", "hba1c (ngsp)", "hba1c (ifcc)", "hemoglobin a1c"],
+    "about": "HbA1c reflects average blood sugar levels over the past 2-3 months, based on how much sugar has attached to hemoglobin in red blood cells. It's a standard way to monitor diabetes control over time, since it isn't affected by what you ate that day.",
+    "watch_for": "Higher values indicate poorer average blood sugar control over recent months and higher risk of diabetes complications; values are generally categorized as normal, prediabetic, or diabetic depending on the lab's cutoffs. Falling values over time generally indicate improving control."
+  },
+  "estimated average glucose": {
+    "match": ["estimated average glucose", "eag"],
+    "about": "This is simply the HbA1c value translated into the same units as a everyday glucose meter reading, making it easier to relate to day-to-day blood sugar checks.",
+    "watch_for": "Moves in lockstep with HbA1c -- a rising eAG means average blood sugar has been trending higher."
+  },
+  "glucose (fasting)": {
+    "match": ["glucose (fasting)", "fasting glucose"],
+    "about": "Measures blood sugar after at least 8 hours without food, which is the standard way to check for diabetes or prediabetes and to see how well blood sugar is being controlled day-to-day.",
+    "watch_for": "Elevated fasting glucose can indicate prediabetes or diabetes, or that current diabetes management isn't fully controlling blood sugar. Low readings can indicate over-treatment with diabetes medication or other causes of hypoglycemia."
+  },
+  "total cholesterol": {
+    "match": ["total cholesterol", "cholesterol (total)"],
+    "about": "The overall amount of cholesterol in the blood, combining LDL, HDL, and other lipid particles. It's a broad first-look number in a lipid (cholesterol) panel.",
+    "watch_for": "Higher totals are generally associated with higher cardiovascular risk, though the breakdown between LDL and HDL below matters more than this single number."
+  },
+  "hdl cholesterol": {
+    "match": ["hdl cholesterol", "hdl"],
+    "about": "Often called 'good' cholesterol, HDL helps carry excess cholesterol away from arteries back to the liver for disposal.",
+    "watch_for": "Unlike most other lipids, higher HDL is generally better -- it's associated with lower cardiovascular risk. Low HDL is the marker to watch here."
+  },
+  "ldl cholesterol": {
+    "match": ["ldl cholesterol", "ldl"],
+    "about": "Often called 'bad' cholesterol, LDL carries cholesterol into artery walls, where it can contribute to plaque buildup over time.",
+    "watch_for": "Higher LDL is associated with greater cardiovascular risk; this is usually the main lipid target when doctors talk about lowering cholesterol."
+  },
+  "non-hdl cholesterol": {
+    "match": ["non-hdl cholesterol", "non hdl cholesterol"],
+    "about": "Total cholesterol minus HDL -- a single number that captures all the potentially artery-clogging cholesterol particles (LDL and others) together.",
+    "watch_for": "Higher values track with higher cardiovascular risk, similar to LDL, and can be useful even when triglycerides are elevated (which can make LDL calculations less reliable)."
+  },
+  "triglycerides": {
+    "match": ["triglycerides"],
+    "about": "A type of fat carried in the blood, largely reflecting recent food intake (especially sugar, refined carbs, and alcohol) and how the body is storing/using energy.",
+    "watch_for": "Elevated triglycerides are associated with cardiovascular risk and, at very high levels, risk of pancreatitis. They're also sensitive to whether the sample was truly fasting."
+  },
+  "vldl cholesterol": {
+    "match": ["vldl cholesterol", "vldl"],
+    "about": "VLDL particles mainly carry triglycerides through the bloodstream; the VLDL number is usually estimated directly from the triglyceride result.",
+    "watch_for": "Tends to rise and fall along with triglycerides -- elevated VLDL usually means elevated triglycerides."
+  },
+  "total cholesterol/hdl ratio": {
+    "match": ["total cholesterol/hdl ratio", "total cholesterol/hdl", "cholesterol/hdl ratio"],
+    "about": "A single ratio combining total cholesterol and HDL that some clinicians use as an additional cardiovascular risk indicator.",
+    "watch_for": "Lower ratios are generally considered more favorable; a rising ratio can reflect falling HDL, rising total cholesterol, or both."
+  },
+  "creatinine": {
+    "match": ["creatinine", "creatinine with egfr"],
+    "about": "A waste product from normal muscle activity that's filtered out of the blood by the kidneys. It's one of the main blood markers used to check kidney function.",
+    "watch_for": "Rising creatinine can indicate reduced kidney filtering capacity. It's usually interpreted together with eGFR below rather than on its own."
+  },
+  "egfr": {
+    "match": ["egfr"],
+    "about": "Estimated Glomerular Filtration Rate -- a calculated estimate of how well the kidneys are filtering blood, based on creatinine, age, and sex.",
+    "watch_for": "Lower eGFR indicates reduced kidney function; values are often grouped into stages of kidney function. A falling trend over time is more meaningful than any single reading."
+  },
+  "uric acid": {
+    "match": ["uric acid", "uric acid (bua)"],
+    "about": "A waste product from the breakdown of purines (found in many foods) that's normally cleared by the kidneys.",
+    "watch_for": "High levels are associated with gout (painful joint inflammation from urate crystals) and can also relate to kidney stones or kidney function."
+  },
+  "alt (sgpt)": {
+    "match": ["alt (sgpt)", "alt", "sgpt"],
+    "about": "An enzyme found mostly in liver cells; it's released into the blood when liver cells are damaged or inflamed, making it a common liver-health screening test.",
+    "watch_for": "Elevated ALT suggests liver cell irritation or damage from causes ranging from fatty liver, alcohol, medications, or viral hepatitis to other conditions -- a single mild elevation is common and often not serious, but a rising or persistent elevation is worth discussing."
+  },
+  "ast (sgot)": {
+    "match": ["ast (sgot)", "ast", "sgot"],
+    "about": "Another liver enzyme, though it's also found in muscle and heart tissue, so it's usually interpreted together with ALT for liver-specific problems.",
+    "watch_for": "Elevated AST can reflect liver irritation (especially alongside a raised ALT), but can also rise from muscle strain/injury, so context matters."
+  },
+  "sodium": {
+    "match": ["sodium"],
+    "about": "The main electrolyte that helps regulate fluid balance, blood pressure, and nerve/muscle function. Part of the standard electrolyte/renal panel.",
+    "watch_for": "Both high and low sodium can affect fluid balance and neurological symptoms; levels are often affected by hydration status, kidney function, or medications."
+  },
+  "potassium": {
+    "match": ["potassium"],
+    "about": "An electrolyte critical for normal heart rhythm and muscle function, closely regulated by the kidneys.",
+    "watch_for": "Both high and low potassium can affect heart rhythm and are taken seriously clinically, especially at extreme values -- this one is often re-checked if abnormal."
+  },
+  "chloride": {
+    "match": ["chloride"],
+    "about": "An electrolyte that works alongside sodium to help maintain fluid balance and acid-base balance in the body.",
+    "watch_for": "Usually moves in the same direction as sodium; abnormal levels are typically interpreted alongside the rest of the electrolyte panel rather than in isolation."
+  },
+  "urea/bun": {
+    "match": ["urea/bun", "urea / bun", "bun", "urea"],
+    "about": "Blood Urea Nitrogen -- a waste product from protein breakdown that's cleared by the kidneys, used alongside creatinine to assess kidney function.",
+    "watch_for": "Can rise with reduced kidney function, dehydration, or high protein intake; it's less kidney-specific than creatinine/eGFR so it's interpreted together with those."
+  },
+  "calcium": {
+    "match": ["calcium"],
+    "about": "Measures total calcium in the blood, important for bones, muscle function, nerve signaling, and blood clotting. Mostly regulated by parathyroid hormone and vitamin D.",
+    "watch_for": "Abnormal calcium can relate to bone health, parathyroid or vitamin D issues, kidney function, or certain medications."
+  },
+  "rbc count (blood)": {
+    "match": ["rbc count (blood)", "red cell count", "rbc count"],
+    "about": "The number of red blood cells in a given volume of blood -- red cells carry oxygen throughout the body. Part of the Complete Blood Count (CBC).",
+    "watch_for": "Low counts can indicate anemia; high counts can relate to dehydration or other conditions affecting red cell production."
+  },
+  "hemoglobin": {
+    "match": ["hemoglobin"],
+    "about": "The oxygen-carrying protein inside red blood cells. One of the most commonly used markers to screen for anemia.",
+    "watch_for": "Low hemoglobin usually indicates anemia (many possible causes, including iron deficiency); high hemoglobin can relate to dehydration or other conditions."
+  },
+  "hct": {
+    "match": ["hct", "hematocrit"],
+    "about": "The percentage of blood volume made up of red blood cells. Tends to track closely with hemoglobin and red cell count.",
+    "watch_for": "Low HCT usually parallels low hemoglobin (anemia); high HCT can relate to dehydration or conditions that increase red cell production."
+  },
+  "mcv": {
+    "match": ["mcv"],
+    "about": "Mean Corpuscular Volume -- the average size of red blood cells, which helps classify the type/cause of anemia when one is present.",
+    "watch_for": "Small cells (low MCV) are often linked to iron deficiency; large cells (high MCV) can relate to vitamin B12/folate deficiency or other causes."
+  },
+  "mch": {
+    "match": ["mch"],
+    "about": "Mean Corpuscular Hemoglobin -- the average amount of hemoglobin per red blood cell.",
+    "watch_for": "Tends to move together with MCV; used alongside other red cell indices to characterize anemia when present."
+  },
+  "mchc": {
+    "match": ["mchc"],
+    "about": "Mean Corpuscular Hemoglobin Concentration -- how concentrated the hemoglobin is within each red blood cell.",
+    "watch_for": "Low values can relate to iron-deficiency-type anemia; used alongside the other red cell indices rather than alone."
+  },
+  "rdw-cv": {
+    "match": ["rdw-cv", "rdw"],
+    "about": "Red cell Distribution Width -- how much red blood cells vary in size from one another.",
+    "watch_for": "A higher RDW can indicate a mix of red cell sizes, which can show up early in some nutritional deficiencies or mixed causes of anemia."
+  },
+  "wbc count (blood)": {
+    "match": ["wbc count (blood)", "white cell count", "wbc count"],
+    "about": "The total number of white blood cells, the immune system's infection-fighting cells. Part of the CBC.",
+    "watch_for": "High counts often relate to infection, inflammation, or stress on the body; low counts can relate to certain infections, bone marrow conditions, or medication effects."
+  },
+  "neutrophils": {
+    "match": ["neutrophils"],
+    "about": "The most common type of white blood cell, first responders against bacterial infections. Reported as a percentage (and sometimes absolute count) of the total white cell count.",
+    "watch_for": "Elevated neutrophils often relate to bacterial infection, inflammation, or physical stress; low levels can increase infection risk."
+  },
+  "lymphocytes": {
+    "match": ["lymphocytes"],
+    "about": "White blood cells central to fighting viral infections and long-term immune memory (includes T cells and B cells).",
+    "watch_for": "Can rise with viral infections or certain blood conditions; can be reduced by some illnesses, medications, or immune conditions."
+  },
+  "monocytes": {
+    "match": ["monocytes"],
+    "about": "White blood cells that help clean up infections and dead cells, and support longer-term immune responses.",
+    "watch_for": "Mild elevations are common during recovery from infection or with chronic inflammation; rarely meaningful in isolation."
+  },
+  "eosinophils": {
+    "match": ["eosinophils"],
+    "about": "White blood cells especially involved in allergic reactions and defense against parasites.",
+    "watch_for": "Elevated eosinophils are commonly linked to allergies, asthma, eczema, or parasitic infection; if persistently high, a doctor may look into these causes."
+  },
+  "basophils": {
+    "match": ["basophils"],
+    "about": "The least common type of white blood cell, involved in allergic and inflammatory responses.",
+    "watch_for": "Usually a very small percentage of the white count; meaningful changes are uncommon and are interpreted alongside the rest of the differential."
+  },
+  "platelet count": {
+    "match": ["platelet count"],
+    "about": "Platelets are small cell fragments that help blood clot. This counts how many are circulating in the blood.",
+    "watch_for": "Low platelet counts can increase bleeding/bruising risk; high counts can relate to inflammation, iron deficiency, or other conditions and can occasionally raise clotting risk."
+  },
+  "chest x-ray (pa/ap)": {
+    "match": ["chest x-ray (pa/ap)", "chest x-ray", "xray - chest"],
+    "about": "A basic imaging test of the lungs, heart, and chest structures, often used to screen for lung problems or get a general look at heart size.",
+    "watch_for": "Findings like cardiomegaly (an enlarged-looking heart silhouette) or lung opacities are described qualitatively by a radiologist rather than as a number, and are usually followed up with clinical correlation or further testing if noted."
+  },
+  "ecg": {
+    "match": ["ecg", "ekg"],
+    "about": "An electrocardiogram records the heart's electrical activity to check rhythm and look for signs of strain, past damage, or conduction problems.",
+    "watch_for": "Reported as a qualitative impression (e.g. normal sinus rhythm, or specific changes noted) rather than a number. Non-specific findings are common and not automatically concerning, but any new or changing finding is worth discussing with a doctor."
+  },
+  "urinalysis - specific gravity": {
+    "match": ["urinalysis - specific gravity"],
+    "about": "Measures how concentrated or diluted the urine is, which relates to hydration status and the kidneys' ability to concentrate urine.",
+    "watch_for": "Very high or low values can reflect dehydration, overhydration, or certain kidney conditions."
+  },
+  "urinalysis - ph": {
+    "match": ["urinalysis - ph"],
+    "about": "Measures how acidic or alkaline the urine is, influenced by diet, metabolism, and certain medical conditions.",
+    "watch_for": "Usually only meaningful alongside other urinalysis findings or in the context of kidney stones or specific metabolic conditions."
+  },
+  "urinalysis - glucose": {
+    "match": ["urinalysis - glucose"],
+    "about": "Checks for sugar in the urine. Normally there should be little to none, since the kidneys reabsorb glucose from filtered blood.",
+    "watch_for": "Glucose in the urine ('glucosuria') most often shows up when blood sugar is high enough to exceed the kidney's reabsorption capacity, as can happen with poorly controlled diabetes."
+  },
+  "urinalysis - blood": {
+    "match": ["urinalysis - blood"],
+    "about": "Checks for blood (or blood breakdown products) in the urine, which shouldn't normally be present.",
+    "watch_for": "Can relate to urinary tract infection, kidney stones, or other urinary tract causes; often interpreted alongside the microscopic RBC count below."
+  },
+  "urinalysis - leucocytes": {
+    "match": ["urinalysis - leucocytes", "urinalysis - leukocytes"],
+    "about": "Checks for a marker of white blood cell activity in the urine (leukocyte esterase), which can indicate inflammation or infection in the urinary tract.",
+    "watch_for": "A positive result is commonly associated with urinary tract infection, especially alongside a raised WBC count in the microscopic exam below."
+  },
+  "urinalysis - protein": {
+    "match": ["urinalysis - protein"],
+    "about": "Checks for protein in the urine, which shouldn't normally be present in more than trace amounts.",
+    "watch_for": "Persistent protein in the urine can be an early sign of kidney stress and is often monitored over time, especially in people with diabetes or high blood pressure."
+  },
+  "urinalysis - ketones": {
+    "match": ["urinalysis - ketones"],
+    "about": "Checks for ketones, byproducts made when the body burns fat for energy instead of glucose.",
+    "watch_for": "Can appear with fasting, low-carb diets, or -- especially in diabetes -- with insufficient insulin, where it can be an early warning sign of diabetic ketoacidosis."
+  },
+  "urinalysis - nitrite": {
+    "match": ["urinalysis - nitrite"],
+    "about": "Certain bacteria that cause urinary tract infections convert urinary nitrate into nitrite, so this is a quick screening flag for possible UTI.",
+    "watch_for": "A positive result suggests a bacterial urinary tract infection, particularly alongside leukocytes or symptoms."
+  },
+  "urinalysis - bilirubin": {
+    "match": ["urinalysis - bilirubin"],
+    "about": "Checks for bilirubin, a byproduct of red blood cell breakdown normally processed by the liver, in the urine.",
+    "watch_for": "Its presence can point toward liver or bile duct problems and is usually followed up with liver-specific blood tests if unexpected."
+  },
+  "urinalysis - urobilinogen": {
+    "match": ["urinalysis - urobilinogen"],
+    "about": "A related breakdown product of bilirubin; small amounts are normal.",
+    "watch_for": "Notably high or low levels can relate to liver or red blood cell conditions and are interpreted alongside bilirubin and liver tests."
+  },
+  "urinalysis - rbc count (urine)": {
+    "match": ["urinalysis - rbc count (urine)"],
+    "about": "A microscopic count of red blood cells in the urine sediment -- a more precise look than the 'blood' dipstick result above.",
+    "watch_for": "Elevated counts can relate to urinary tract infection, kidney stones, or irritation elsewhere in the urinary tract."
+  },
+  "urinalysis - wbc count (urine)": {
+    "match": ["urinalysis - wbc count (urine)"],
+    "about": "A microscopic count of white blood cells in the urine sediment, a more precise look than the leukocyte dipstick result above.",
+    "watch_for": "Elevated counts are commonly associated with urinary tract infection or inflammation."
+  },
+  "urinalysis - color": {
+    "match": ["urinalysis - color"],
+    "about": "A basic visual check of urine color, which can be affected by hydration, diet, medications, or certain medical conditions.",
+    "watch_for": "Usually only notable if unusually dark, red/pink, or otherwise strikingly different from a typical pale-yellow to amber range."
+  },
+  "urinalysis - appearance": {
+    "match": ["urinalysis - appearance"],
+    "about": "Whether the urine looks clear or cloudy; cloudiness can come from crystals, cells, mucus, or bacteria.",
+    "watch_for": "Cloudy urine alongside other abnormal urinalysis findings can support a urinary tract infection or other process; on its own it's a mild, nonspecific clue."
+  },
+  "urinalysis - epithelial cells": {
+    "match": ["urinalysis - epithelial cells"],
+    "about": "Cells shed from the lining of the urinary tract, normally present in small numbers as part of routine cell turnover.",
+    "watch_for": "A few are normal; larger numbers can simply reflect how the sample was collected, though very high numbers can be noted alongside other findings."
+  },
+  "urinalysis - bacteria": {
+    "match": ["urinalysis - bacteria"],
+    "about": "A visual estimate of bacteria seen under the microscope in the urine sample.",
+    "watch_for": "Some bacteria can be normal contamination from collection; more bacteria alongside leukocytes/nitrite/symptoms points more toward a urinary tract infection."
+  },
+  "urinalysis - casts": {
+    "match": ["urinalysis - casts"],
+    "about": "Casts are tiny cylindrical structures that form in the kidney's tubules; their presence and type can point toward specific kidney conditions.",
+    "watch_for": "'None' is the expected, reassuring result; specific cast types found on a report are typically followed up by a doctor."
+  }
+}
