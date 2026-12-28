@@ -153,6 +153,28 @@ def test_user_registration_and_data_isolation(client):
     assert client.get("/api/export/xlsx").status_code == 200
     assert client.get("/api/export/json").status_code == 200
 
+    # Long qualitative radiology/ECG impressions (>120 chars) must commit cleanly
+    long_impression = "Normal sinus rhythm; no acute ST-T wave changes; " * 4
+    res_long = client.post(
+        "/api/labs/commit",
+        headers={"X-CSRF-Token": mom_csrf},
+        json={
+            "lab_date": "2026-09-01",
+            "source_file": "ecg.pdf",
+            "rows": [
+                {
+                    "test_name": "ECG",
+                    "value": long_impression.strip(),
+                    "value_numeric": None,
+                    "unit": "",
+                    "ref_range": "",
+                    "flag": "Normal",
+                }
+            ],
+        },
+    )
+    assert res_long.status_code == 200, res_long.text
+
 
 def test_pdf_text_heuristic_parser():
     from app.parser import parse_lab_text

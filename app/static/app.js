@@ -45,7 +45,13 @@ async function api(path, options = {}) {
   const isJson = (res.headers.get("content-type") || "").includes("application/json");
   const data = isJson ? await res.json() : null;
   if (!res.ok) {
-    const err = new Error((data && data.detail) || `Request failed (${res.status})`);
+    let msg = `Request failed (${res.status})`;
+    if (data && typeof data.detail === "string") {
+      msg = data.detail;
+    } else if (data && Array.isArray(data.detail) && data.detail.length) {
+      msg = data.detail.map((d) => `${(d.loc || []).slice(-2).join(".")}: ${d.msg}`).join("; ");
+    }
+    const err = new Error(msg);
     err.status = res.status;
     throw err;
   }

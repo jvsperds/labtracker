@@ -1,6 +1,6 @@
 services:
   labtracker:
-    image: ghcr.io/jvsperds/labtracker:v0.1.1
+    image: ghcr.io/jvsperds/labtracker:v0.1.2
     build: .
     container_name: labtracker
     restart: unless-stopped

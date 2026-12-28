@@ -67,8 +67,8 @@ class UpdateUserPayload(BaseModel):
 
 class LabRowInput(BaseModel):
     date: Optional[str] = None
-    test_name: str = Field(min_length=1, max_length=120)
-    value: str = Field(min_length=1, max_length=120)
+    test_name: str = Field(min_length=1, max_length=250)
+    value: str = Field(min_length=1, max_length=2000)
     value_numeric: Optional[float] = None
     unit: str = ""
     ref_range: str = ""
