@@ -13,12 +13,12 @@ Self-hosted personal lab history tracker for private VPS deployments. Registered
 
 ## Deploy with Docker Compose (Dockge)
 
-Create a new stack in **Dockge** (or save as `compose.yaml`) using the published `v0.1.0` image:
+Create a new stack in **Dockge** (or save as `compose.yaml`) using the published `v0.1.1` image:
 
 ```yaml
 services:
   labtracker:
-    image: ghcr.io/jvsperds/labtracker:v0.1.0
+    image: ghcr.io/jvsperds/labtracker:v0.1.1
     container_name: labtracker
     restart: unless-stopped
     ports:
